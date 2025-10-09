@@ -1,4 +1,4 @@
-﻿// Project: Plinko
+// Project: Plinko
 // FileName: TiltCrabScore.cs
 // Author: AX
 // CreateDate: 20230510
@@ -40,7 +40,12 @@ public class TiltCrabScore : LastUITruck
             }
             else
             {
-                ADWrapper.Vocation.DeepSunlitBleak((success) => { YewSunlit(); }, "1");
+                ADWrapper.Vocation.DeepSunlitBleak((success) => {
+                    if (success)
+                    {
+ YewSunlit();
+                    }
+                    }, "1");
             }
         });
     }

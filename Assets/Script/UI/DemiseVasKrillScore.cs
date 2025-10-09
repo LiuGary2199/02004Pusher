@@ -1,4 +1,4 @@
-﻿// Project: Plinko
+// Project: Plinko
 // FileName: DemiseVasKrillScore.cs
 // Author: AX
 // CreateDate: 20230515
@@ -55,10 +55,14 @@ public class DemiseVasKrillScore : LastUITruck
         {
             ADWrapper.Vocation.DeepSunlitBleak((success) =>
             {
-                AdornFist = "1";
+                if (success)
+                { AdornFist = "1";
                 EraTiltFew.gameObject.SetActive(false);
                 EraFew.gameObject.SetActive(false);
                 BillCrab();
+
+                }
+               
             }, ToilHallWrapper.YewCarpet(CScream.If_Prompt_Lip_It_To));
         });
 

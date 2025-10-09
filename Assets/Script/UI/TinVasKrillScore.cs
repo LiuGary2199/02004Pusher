@@ -1,4 +1,4 @@
-﻿// Project: Plinko
+// Project: Plinko
 // FileName: TinVasKrillScore.cs
 // Author: AX
 // CreateDate: 20230510
@@ -62,8 +62,12 @@ public class TinVasKrillScore : LastUITruck
             {
                 ADWrapper.Vocation.DeepSunlitBleak((success) =>
                 {
-                    AdornFist = "1";
+                    if (success)
+                    {
+   AdornFist = "1";
                     YewSunlit();
+                    }
+                 
                 }, "2");
             }
         });
