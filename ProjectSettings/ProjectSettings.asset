@@ -172,7 +172,7 @@ PlayerSettings:
     iPhone: 9
     tvOS: 0
   overrideDefaultApplicationIdentifier: 1
-  AndroidBundleVersionCode: 3
+  AndroidBundleVersionCode: 4
   AndroidMinSdkVersion: 28
   AndroidTargetSdkVersion: 35
   AndroidPreferredInstallLocation: 1
@@ -293,7 +293,7 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 2800000, guid: b90910888c7a7ce40aa2802aac97c5b2, type: 3}
+      m_Icon: {fileID: 2800000, guid: 4a386f282268a2d4ea09644659d904ee, type: 3}
       m_Width: 128
       m_Height: 128
       m_Kind: 0
