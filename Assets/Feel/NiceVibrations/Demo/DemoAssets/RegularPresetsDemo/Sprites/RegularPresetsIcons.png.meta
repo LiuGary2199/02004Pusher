@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: a39bb77f2cbc9ed4ebf2d6ff0d1f4c48
+guid: fe42c8b526e77e54ab91d0590272d9e8
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -145,18 +145,6 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
     buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
-    buildTarget: Server
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -391,16 +379,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      RegularPresetsIcons_7: -1001581268832274596
       RegularPresetsIcons_0: -122496617620796665
-      RegularPresetsIcons_6: -1927911570766903740
-      RegularPresetsIcons_5: -4594720345167028440
+      RegularPresetsIcons_1: -970488182351979515
+      RegularPresetsIcons_2: 7590535577056678407
       RegularPresetsIcons_3: 1161443714384828998
       RegularPresetsIcons_4: -5435255387823749147
-      RegularPresetsIcons_2: 7590535577056678407
-      RegularPresetsIcons_9: 1833921066897734877
-      RegularPresetsIcons_1: -970488182351979515
+      RegularPresetsIcons_5: -4594720345167028440
+      RegularPresetsIcons_6: -1927911570766903740
+      RegularPresetsIcons_7: -1001581268832274596
       RegularPresetsIcons_8: -6205461316961850552
+      RegularPresetsIcons_9: 1833921066897734877
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0
